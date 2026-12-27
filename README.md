@@ -65,3 +65,7 @@ Your password is saved on your computer so the tool can log in for you. Use it o
 ## Disclaimer
 
 Unofficial tool, not affiliated with IIT (ISM) Dhanbad. Use it in accordance with your institute's network policy.
+
+## Licence
+
+[MIT](LICENSE)
